@@ -11,3 +11,6 @@ npm-debug.log
 .spago
 .purmeta/
 .DS_Store
+
+.cache/
+tmp/
